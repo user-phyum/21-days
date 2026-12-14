@@ -145,6 +145,60 @@ details.more .bonus{background:var(--gold);color:#5a3a00;border-radius:99px;padd
 .chips button{border:2px solid #d6e2f2;background:#fff;border-radius:99px;padding:6px 12px;font-weight:800;font-size:.85rem;color:var(--ink)}
 .chips button.on{background:var(--blue);border-color:var(--blue);color:#fff}
 
+
+/* Tutorial */
+.tut-btn{width:100%;background:linear-gradient(135deg,#2f8cff,#6aa9ff);color:#fff;font-size:1rem;padding:12px;border-radius:14px;box-shadow:0 4px 0 #1c64c4}
+#tutBg .modal{max-width:640px}
+#tutHead{padding:14px 18px;border-radius:22px 22px 0 0;display:flex;gap:12px;align-items:center}
+#tutHead .emo{font-size:2.6rem}
+.tmeta{display:flex;gap:6px;flex-wrap:wrap;margin-top:4px}
+.tmeta span{background:#fff;border-radius:99px;padding:2px 10px;font-size:.78rem;font-weight:800}
+#tutBody{padding:14px 18px}
+.tneed{background:#f6f9ff;border-radius:12px;padding:8px 12px;margin-bottom:10px}
+.tneed summary{font-weight:800;cursor:pointer}
+.needs{display:flex;flex-direction:column;gap:4px;margin-top:6px}
+.needs label{font-weight:700;font-size:.9rem;display:flex;gap:8px;align-items:center}
+.tsafe{background:#fff1f0;border-left:5px solid #e53935;border-radius:10px;padding:8px 12px;font-weight:700;font-size:.88rem;margin-bottom:10px}
+.tstep{margin-bottom:12px}
+.timg{background:#fffef6;border:2px dashed #e6dcb8;border-radius:16px;padding:10px;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:6px;min-height:150px}
+.tsvg{width:100%;max-width:420px;height:auto;display:block}
+.temoji{font-size:3.2rem;text-align:center;letter-spacing:4px;line-height:1.3}
+.tnum{font-weight:800;color:var(--muted);font-size:.8rem;margin-top:10px}
+.tstep h3{font-size:1.35rem;margin:2px 0 4px}
+.tstep p{margin:0;font-size:1rem;line-height:1.5}
+.ttip{margin-top:8px;background:#fff8d6;border-radius:10px;padding:8px 12px;font-size:.9rem;font-weight:700}
+.tbox{border-radius:12px;padding:12px 16px;font-size:.95rem;line-height:1.7;width:100%;border:2px solid #eee}
+.ttbl{border-collapse:collapse;width:100%;font-size:.88rem;background:#fff}
+.ttbl th{background:var(--ink);color:#fff;padding:6px}
+.ttbl td{border:1px solid #d6e2f2;padding:6px;text-align:center}
+.bingo{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;width:100%}
+.bingo div{background:#ffe3f0;border-radius:10px;padding:10px 6px;text-align:center;font-weight:800;font-size:.82rem;min-height:56px;display:flex;align-items:center;justify-content:center}
+.doa{background:#e8f5e9;border-radius:12px;padding:10px 14px;margin:4px 0;width:100%;font-size:.9rem}
+.doa .arab{font-size:1.6rem;line-height:2;margin:4px 0;font-family:'Amiri','Scheherazade New','Traditional Arabic',serif}
+.tdots{display:flex;gap:6px;justify-content:center;margin-top:6px}
+.tdots button{width:12px;height:12px;border-radius:50%;border:none;background:#cfd8e6;padding:0}
+.tdots button.on{background:var(--blue);width:28px;border-radius:99px}
+#tutFoot{padding:0 18px 18px;display:flex;flex-direction:column;gap:10px}
+.tnav{display:flex;gap:8px}
+.tnav .big{flex:1;font-size:1.1rem;padding:12px}
+
+/* Video */
+.vid-btn{background:#ff0033;color:#fff;font-size:.85rem;padding:7px 12px;border-radius:99px;box-shadow:0 3px 0 #b30024}
+.vid-btn.full{width:100%;font-size:1rem;padding:11px;border-radius:14px;margin-top:8px}
+.vdot{position:absolute;top:5px;right:6px;background:#ff0033;color:#fff;font-size:.6rem;width:18px;height:18px;border-radius:50%;display:flex;align-items:center;justify-content:center}
+.tile.done .vdot{right:26px}
+#vidBg{z-index:60}
+#vidBg .modal{max-width:760px}
+#vidTitle{padding:14px 18px 8px}
+.vframe{position:relative;width:100%;aspect-ratio:16/9;background:#000}
+.vframe iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.vlist{display:flex;gap:10px;padding:12px 18px;overflow-x:auto}
+.vitem{flex:0 0 200px;border:3px solid transparent;background:#f3f6fb;border-radius:12px;padding:0;text-align:left;overflow:hidden;font-weight:800;font-size:.8rem;color:var(--ink)}
+.vitem img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block}
+.vitem span{display:block;padding:6px 8px}
+.vitem.on{border-color:#ff0033}
+.vnote{padding:0 18px;font-size:.82rem;color:var(--muted);font-weight:700}
+.vfoot{display:flex;gap:8px;justify-content:flex-end;padding:12px 18px 18px;flex-wrap:wrap}
 /* Logbook */
 .log-item{display:flex;gap:12px;padding:12px;border-radius:14px;background:#f8fbff;margin-bottom:10px;align-items:flex-start}
 .log-item .emo{font-size:2rem}
@@ -247,7 +301,12 @@ footer{text-align:center;font-family:'Baloo 2';font-weight:800;color:var(--blue)
   body.print-log #tab-log{display:block!important}
   body.print-log .card{box-shadow:none}
   body.print-log .print-head{display:block!important}
-  body.print-cert .wrap,body.print-cert #modalBg,body.print-cert .toast,body.print-cert .cert-tools{display:none!important}
+  body.print-tut .wrap,body.print-tut #modalBg,body.print-tut #certBg,body.print-tut .toast,body.print-tut #tutFoot,body.print-tut .top-band{display:none!important}
+  body.print-tut #tutBg{display:block!important;position:static;background:none;padding:0}
+  body.print-tut #tutBg .modal{box-shadow:none;max-width:none;max-height:none;overflow:visible}
+  body.print-tut .tstep{break-inside:avoid}
+  body.print-tut *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  body.print-cert .wrap,body.print-cert #tutBg,body.print-cert #modalBg,body.print-cert .toast,body.print-cert .cert-tools{display:none!important}
   body.print-cert #certBg{display:block!important;position:static;background:none;padding:0}
   body.print-cert #certBg .modal{box-shadow:none;max-width:none;max-height:none;overflow:visible;background:none;border-radius:0}
   body.print-cert .cert-scroll{padding:0}
@@ -301,7 +360,7 @@ footer{text-align:center;font-family:'Baloo 2';font-weight:800;color:var(--blue)
         </div>
       </div>
       <div class="row" style="gap:8px">
-        <button class="btn btn-primary" id="btnNext">▶ Mulai aktivitas ini</button>
+        <button class="btn btn-primary" id="btnNext">📘 Mulai aktivitas ini</button>
         <button class="btn btn-pink" id="btnDice"><span class="dice" id="diceIc">🎲</span> Acak aktivitas</button>
       </div>
     </div>
@@ -447,7 +506,7 @@ footer{text-align:center;font-family:'Baloo 2';font-weight:800;color:var(--blue)
       </div>
     </div>
     <div class="modal-body">
-      <details class="ideas" id="mIdeasBox"><summary>💡 Bingung mau apa? Lihat ide kegiatan</summary><div id="mIdeas"></div></details>
+      <button class="btn tut-btn" onclick="openTut(cur.id)">📘 Lihat tutorial langkah demi langkah</button><div id="mVid"></div><div id="mIdeas" hidden></div><details id="mIdeasBox" hidden></details>
 
       <div class="q"><span class="qn">1</span> Bagaimana perasaanmu?</div>
       <div class="pick big" id="fMood"></div>
@@ -476,6 +535,16 @@ footer{text-align:center;font-family:'Baloo 2';font-weight:800;color:var(--blue)
     </div>
   </div>
 </div>
+<!-- Video modal -->
+<div class="modal-bg" id="vidBg"><div class="modal">
+  <div id="vidTitle"></div>
+  <div class="vframe" id="vidFrame"></div>
+  <div class="vlist" id="vidList"></div>
+  <div class="vnote">📺 Video dari YouTube sebagai inspirasi. Tonton bersama orang tua, lalu matikan gadget dan mulai beraktivitas! Jika video tidak bisa diputar di sini, tekan “Buka di YouTube”.</div>
+  <div class="vfoot"><a class="btn btn-ghost" id="vidOpen" target="_blank" rel="noopener" style="text-decoration:none">↗ Buka di YouTube</a><button class="btn btn-primary" onclick="closeVid()">Tutup</button></div>
+</div></div>
+<!-- Tutorial modal -->
+<div class="modal-bg" id="tutBg"><div class="modal"><div id="tutHead"></div><div id="tutBody"></div><div id="tutFoot"></div></div></div>
 <!-- Certificate modal -->
 <div class="modal-bg" id="certBg">
   <div class="modal">
@@ -724,8 +793,8 @@ function quickCheck(id,v){S.acts[id]=Object.assign({date:today()},S.acts[id]||{}
 /* ---------- Dice ---------- */
 document.getElementById('btnDice').onclick=()=>{const left=ACTS.filter(a=>!isDone(a.id));if(!left.length){toast('Semua sudah selesai! 🏆');return}
   const d=document.getElementById('diceIc');d.classList.remove('roll');void d.offsetWidth;d.classList.add('roll');
-  setTimeout(()=>{const p=left[Math.floor(Math.random()*left.length)];toast(`🎲 Dapat: Day ${p.id} – ${p.t}`);openAct(p.id)},650)};
-document.getElementById('btnNext').onclick=()=>{const n=nextAct();if(n)openAct(n.id)};
+  setTimeout(()=>{const p=left[Math.floor(Math.random()*left.length)];toast(`🎲 Dapat: Day ${p.id} – ${p.t}`);openTut(p.id)},650)};
+document.getElementById('btnNext').onclick=()=>{const n=nextAct();if(n)openTut(n.id)};
 
 /* ---------- Times table race ---------- */
 let tbl='mix',race=null;
@@ -787,6 +856,383 @@ document.getElementById('logFilter').onchange=renderLog;
 document.getElementById('modalBg').onclick=e=>{if(e.target.id==='modalBg')closeModal()};
 document.addEventListener('keydown',e=>{if(e.key==='Escape'){closeModal();closeCert()}});
 load();S.stickers=S.stickers||[];S.raceDaily=S.raceDaily||{};drawTbl();renderAll();
+</script>
+<script>
+/* ================= TUTORIALS ================= */
+const K='#1f2a44',PK='#ff8fb8',PKD='#e0558f',BL='#2f8cff',RD='#e53935',GR='#4caf50',BR='#8d5a3b',YL='#ffd54f';
+const sv=(inner,vb='0 0 200 150')=>`<svg viewBox="${vb}" xmlns="http://www.w3.org/2000/svg" class="tsvg"><defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="${RD}"/></marker></defs>${inner}</svg>`;
+const pg=(pts,f,sw=2)=>`<polygon points="${pts}" fill="${f}" stroke="${K}" stroke-width="${sw}" stroke-linejoin="round"/>`;
+const rc=(x,y,w,h,f,rx=0,s=K)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${rx}" fill="${f}" stroke="${s}" stroke-width="2"/>`;
+const ln=(x1,y1,x2,y2,c=K,w=2,d='')=>`<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="${c}" stroke-width="${w}" ${d?`stroke-dasharray="${d}"`:''} stroke-linecap="round"/>`;
+const dl=(x1,y1,x2,y2)=>ln(x1,y1,x2,y2,BL,2.5,'7 5');
+const cut=(x1,y1,x2,y2)=>ln(x1,y1,x2,y2,RD,2.5,'4 4');
+const ar=(d,both)=>`<path d="${d}" fill="none" stroke="${RD}" stroke-width="2.5" marker-end="url(#ah)" ${both?'marker-start="url(#ah)"':''}/>`;
+const tx=(x,y,s,sz=11,c=K,a='middle',w=800)=>`<text x="${x}" y="${y}" font-size="${sz}" fill="${c}" text-anchor="${a}" font-weight="${w}" font-family="Nunito,sans-serif">${s}</text>`;
+const ci=(cx,cy,r,f,s=K,sw=2)=>`<circle cx="${cx}" cy="${cy}" r="${r}" fill="${f}" stroke="${s}" stroke-width="${sw}"/>`;
+const el=(cx,cy,rx,ry,f,rot=0,s=K)=>`<ellipse cx="${cx}" cy="${cy}" rx="${rx}" ry="${ry}" fill="${f}" stroke="${s}" stroke-width="2" transform="rotate(${rot} ${cx} ${cy})"/>`;
+const pa=(d,f='none',s=K,w=2)=>`<path d="${d}" fill="${f}" stroke="${s}" stroke-width="${w}" stroke-linejoin="round" stroke-linecap="round"/>`;
+const HEART='M100 105 C 60 80 60 45 85 45 C 95 45 100 55 100 60 C 100 55 105 45 115 45 C 140 45 140 80 100 105Z';
+const box=(h,bg='#fff')=>`<div class="tbox" style="background:${bg}">${h}</div>`;
+
+/* --- Day 1: house --- */
+function house(n){const c=n>=5;let s=ln(15,132,185,132,'#7cb342',4);
+  if(c)s+=ci(170,25,12,YL,'#f9a825')+rc(28,104,7,28,'#8d6e63')+ci(31,96,14,'#66bb6a');
+  s+=rc(60,72,80,60,c?'#ffe0b2':'#fff');
+  if(n>=2)s+=pg('48,72 100,30 152,72',c?'#e57373':'#fff');
+  if(n>=3)s+=rc(90,97,20,35,c?'#8d6e63':'#fff')+ci(105,116,1.8,K);
+  if(n>=4)[68,116].forEach(x=>{s+=rc(x,82,16,16,c?'#81d4fa':'#fff')+ln(x+8,82,x+8,98)+ln(x,90,x+16,90)});
+  const lab=['','① persegi = badan rumah','② segitiga = atap','③ pintu','④ jendela','⑤ warnai & hias!'][n];
+  return sv(s+tx(100,148,lab,11,'#d81b60'),'0 0 200 152')}
+
+/* --- Day 2: origami dog --- */
+const dogEars=pg('75,55 55,80 85,99',PKD)+pg('125,55 145,80 115,99',PKD);
+const DOG=[
+ sv(rc(50,10,90,130,'#fff')+dl(50,10,140,100)+ar('M134 16 Q 75 28 57 92')+cut(46,100,144,100)+tx(170,104,'✂ gunting',11,RD)+tx(170,60,'lipat',11,BL)+tx(25,140,'HVS',10,'#777')),
+ sv(pg('100,15 170,80 100,145 30,80','#fff')+dl(30,80,170,80)+ar('M108 22 Q 160 80 108 138')+tx(100,60,'sisi putih',10,'#777')+tx(100,72,'di atas',10,'#777')),
+ sv(pg('30,55 170,55 100,125',PK)+dl(100,55,100,125)+ar('M42 50 Q 100 10 158 50',true)+tx(100,140,'lipat, lalu buka lagi',11,BL)),
+ sv(pg('30,55 170,55 100,125',PK)+ln(100,55,100,125,'#c2185b',1,'2 3')+dl(75,55,55,80)+dl(125,55,145,80)+ar('M33 62 Q 45 98 78 98')+ar('M167 62 Q 155 98 122 98')+tx(40,40,'telinga',11,RD)+tx(160,40,'telinga',11,RD)),
+ sv(pg('75,55 125,55 145,80 100,125 55,80',PK)+dogEars+dl(80,108,120,108)+ar('M100 122 Q 128 112 104 94')+tx(160,125,'lipat ujung',11,RD)+tx(160,137,'ke atas',11,RD)),
+ sv(pg('75,55 125,55 145,80 117,108 83,108 55,80',PK)+dogEars+pg('83,108 117,108 100,91',PKD)+ci(88,75,4,K)+ci(112,75,4,K)+el(100,96,6,4,K)+pa('M93 103 Q 100 108 107 103')+tx(100,140,'Guk guk! 🐶',13,'#d81b60')),
+];
+
+/* --- Day 3: cup garden --- */
+function cup(n){let s='';s+=pg('70,55 130,55 122,135 78,135','#e3f2fd');
+  if(n>=2)s+=pg('72.5,72 127.5,72 122,135 78,135',BR,0);
+  s+=pg('70,55 130,55 122,135 78,135','none');
+  if(n===1)s+=ci(88,130,2.5,K)+ci(100,131,2.5,K)+ci(112,130,2.5,K)+tx(165,120,'lubang',11,RD)+tx(165,132,'kecil',11,RD)+ar('M150 124 Q 135 132 118 131');
+  if(n===2)s+=tx(172,90,'tanah ¾',11,BR)+ar('M148 86 L 131 86');
+  if(n===3)s+=el(90,72,4,2.5,'#fff59d')+el(100,72,4,2.5,'#fff59d')+el(110,72,4,2.5,'#fff59d')+ar('M150 50 Q 130 52 112 68')+tx(165,44,'2–3 biji',11,RD)+tx(40,40,'dalamnya',10,K)+tx(40,52,'1 ruas jari',10,K);
+  if(n===4)s+=rc(135,20,42,26,'#64b5f6',8)+ln(135,30,112,44,'#64b5f6',5)+ci(108,52,3,BL,BL)+ci(103,62,3,BL,BL)+ci(112,60,3,BL,BL)+ci(170,120,13,YL,'#f9a825')+tx(40,40,'siram',11,BL)+tx(40,52,'sedikit',11,BL);
+  if(n===5)s+=pa('M100 72 Q 97 50 100 30',GR,'#2e7d32',4)+el(88,34,10,5,'#81c784',-25,'#2e7d32')+el(112,30,10,5,'#81c784',25,'#2e7d32')+ci(170,25,12,YL,'#f9a825')+tx(40,40,'tunas!',13,'#2e7d32');
+  return sv(s)}
+
+/* --- Day 6: mini book --- */
+const sheet=(x='')=>sv(rc(20,30,160,90,'#fff')+x);
+const BOOK=[
+ sheet(dl(20,75,180,75)+ar('M60 36 Q 30 75 60 114',true)+tx(100,140,'lipat memanjang, lalu buka',11,BL)),
+ sheet(dl(60,30,60,120)+dl(100,30,100,120)+dl(140,30,140,120)+dl(20,75,180,75)+[40,80,120,160].map((x,i)=>tx(x,57,i+1,12,'#999')+tx(x,102,i+5,12,'#999')).join('')+tx(100,140,'lipat jadi 8 kotak, lalu buka',11,BL)),
+ sheet(ln(60,30,60,120,'#bbb',1)+ln(100,30,100,120,'#bbb',1)+ln(140,30,140,120,'#bbb',1)+ln(20,75,180,75,'#bbb',1)+cut(60,75,140,75)+tx(100,68,'✂ gunting di sini',12,RD)+tx(100,140,'gunting garis tengah saja (2 kotak)',11,RD)),
+ sv(rc(88,15,24,120,PK)+rc(40,63,120,24,PK)+rc(88,63,24,24,PK)+ar('M20 75 L 36 75')+ar('M180 75 L 164 75')+tx(100,145,'dorong kedua ujung ke tengah',11,RD)),
+ sv(rc(65,20,70,100,'#fff59d',4)+ln(70,20,70,120,K,3)+tx(102,45,'My',14,'#d81b60')+tx(102,62,'Story',14,'#d81b60')+tx(102,95,'⭐🐬',18)+tx(102,140,'Buku mini 8 halaman jadi!',12,'#2e7d32')),
+];
+
+/* --- Day 8: congklak & engklek --- */
+const CONGKLAK=sv(`<rect x="8" y="42" width="184" height="66" rx="33" fill="#c58b4f" stroke="${K}" stroke-width="2"/>`+ci(26,75,13,'#8d5a3b')+ci(174,75,13,'#8d5a3b')+
+ [0,1,2,3,4,5,6].map(i=>{const x=46+i*18;return ci(x,60,7,'#8d5a3b')+ci(x,90,7,'#8d5a3b')}).join('')+
+ tx(26,30,'lumbung',10)+tx(174,30,'lumbung',10)+tx(100,30,'7 lubang lawan',10,'#777')+tx(100,132,'7 lubang milikmu (isi 7 biji)',10,RD)+ar('M60 103 Q 110 112 160 103'),'0 0 200 140');
+const ENGKLEK=sv([[80,160,1],[80,130,2],[80,100,3],[60,70,4],[100,70,5],[80,40,6]].map(([x,y,n])=>rc(x,y,40,30,'#fff')+tx(x+20,y+20,n,14,'#1565c0')).join('')+
+ pa('M80 40 A 20 20 0 0 1 120 40 Z','#fff59d')+tx(100,34,'gunung',9)+tx(160,178,'mulai',11,RD)+ar('M150 180 L 124 182')+tx(35,85,'2 kaki',10,'#2e7d32')+ar('M38 90 L 58 88')+tx(165,145,'1 kaki',10,'#2e7d32')+ar('M150 145 L 122 145'),'0 0 200 200');
+
+/* --- Day 9: map --- */
+const MAP=sv(rc(10,10,180,120,'#fffde7')+ln(100,10,100,80)+ln(10,80,190,80)+ln(140,80,140,130)+
+ tx(55,45,'Kamar',11,'#777')+tx(145,45,'Dapur',11,'#777')+tx(75,110,'Ruang Tamu',11,'#777')+tx(180,95,'Teras',11,'#777')+
+ pa('M30 120 Q 60 90 50 60 Q 70 30 120 55 Q 160 60 162 96','none',RD,2)+
+ [[30,120,1],[50,60,2],[120,55,3]].map(([x,y,n])=>ci(x,y,7,'#fff',RD)+tx(x,y+4,n,10,RD)).join('')+tx(162,112,'✖',20,RD)+tx(162,126,'harta!',10,RD),'0 0 200 140');
+
+/* --- Day 10: leaf --- */
+const LEAF=sv(pa('M40 75 Q 100 15 170 75 Q 100 135 40 75 Z','#81c784','#2e7d32',2.5)+ln(40,75,170,75,'#2e7d32',2)+
+ [70,100,130].map(x=>ln(x,75,x+18,52,'#2e7d32',1.5)+ln(x,75,x+18,98,'#2e7d32',1.5)).join('')+ln(15,88,40,75,BR,4)+
+ tx(105,20,'tepi daun',10,RD)+ar('M105 24 L 105 42')+tx(150,130,'tulang daun',10,RD)+ar('M140 122 L 120 80')+tx(25,115,'tangkai',10,RD)+ar('M25 106 L 24 88'),'0 0 200 140');
+const RUB=sv(pa('M45 80 Q 100 30 160 80 Q 100 130 45 80 Z','#81c784','#2e7d32',2)+`<rect x="25" y="25" width="150" height="110" fill="#fff" opacity=".75" stroke="${K}" stroke-width="2"/>`+
+ [0,1,2,3,4,5,6].map(i=>ln(55+i*14,52,45+i*14,108,'#7b1fa2',6)).join('')+`<rect x="150" y="10" width="14" height="40" rx="3" fill="#ab47bc" stroke="${K}" stroke-width="2" transform="rotate(30 157 30)"/>`+tx(100,148,'gosok krayon di atas daun',10,RD),'0 0 200 152');
+
+/* --- Day 12: obstacle --- */
+const OBST=sv(ln(25,135,25,105,K,2)+pg('25,105 45,112 25,119','#66bb6a',1.5)+tx(25,148,'START',10,'#2e7d32')+
+ pa('M30 128 Q 50 120 55 105 Q 60 80 78 72 Q 100 70 98 100 Q 105 120 125 110 Q 150 95 130 70 Q 160 60 170 75 Q 190 60 195 35','none',RD,2)+
+ el(55,103,12,7,YL)+el(78,72,12,7,YL)+el(98,100,12,7,YL)+tx(78,58,'zig-zag bantal',9)+
+ rc(115,95,30,22,'#a1887f',3)+tx(130,133,'merangkak',9)+tx(130,143,'di bawah meja',9)+
+ pa('M160 60 Q 170 80 180 70',  'none','#6d4c41',4)+tx(150,52,'lompati tali',9)+
+ ln(195,35,195,8,K,2)+pg('195,8 215,15 195,22','#ef5350',1.5)+tx(172,12,'FINISH',10,RD),'0 0 220 150');
+
+/* --- Day 13: volcano --- */
+const VOL1=sv(rc(15,122,170,14,'#bdbdbd',6)+pg('45,124 88,55 112,55 155,124',BR)+rc(90,46,20,12,'#90caf9',2)+
+ tx(6,14,'botol kecil berisi:',9.5,K,'start')+tx(6,26,'• 2 sdm baking soda',9.5,K,'start')+tx(6,38,'• 1 tetes sabun + pewarna',9.5,K,'start')+ar('M60 44 L 86 50')+
+ rc(160,38,26,30,'#e1f5fe',3)+tx(173,82,'cuka',10,BL)+ar('M158 58 Q 135 66 113 54')+tx(100,148,'nampan',10,'#777'));
+const VOL2=sv(rc(15,122,170,14,'#bdbdbd',6)+pg('45,124 88,55 112,55 155,124',BR)+
+ pa('M88 55 Q 78 30 92 22 Q 100 8 110 22 Q 125 30 112 55 Z','#ff7043','#bf360c')+pa('M95 55 Q 80 80 72 100 Q 70 108 78 104 Q 88 80 100 58 Z','#ff7043','#bf360c')+pa('M108 55 Q 125 85 132 98 Q 136 105 128 102 Q 115 80 104 58 Z','#ff7043','#bf360c')+
+ tx(100,148,'Busss! busa keluar seperti lava 🌋',11,'#bf360c'));
+
+/* --- Day 14: snakes & ladders --- */
+function miniBoard(){let s='';for(let n=1;n<=25;n++){const r=Math.floor((n-1)/5);let c=(n-1)%5;if(r%2)c=4-c;const x=40+c*24,y=111-r*24;
+  s+=rc(x,y,24,24,(r+c)%2?'#fff9c4':'#e1f5fe',0,'#90a4ae')+tx(x+12,y+15,n,9,'#555')}
+  s+=ln(96,123,72,75,BR,3)+ln(104,123,80,75,BR,3);for(let i=1;i<6;i++){const t=i/6;s+=ln(96-24*t,123-48*t,104-24*t,123-48*t,BR,2)}
+  s+=pa('M52 27 Q 72 45 52 63 Q 32 81 52 99','none','#43a047',5)+ci(52,27,5,'#43a047','#1b5e20');
+  return sv(s+tx(185,70,'tangga',10,BR)+tx(185,82,'= naik',10,BR)+tx(10,50,'ular',10,'#2e7d32')+tx(10,62,'= turun',10,'#2e7d32'),'-20 0 230 140')}
+
+/* --- Day 15: bed --- */
+function bed(n){let s=rc(18,40,12,85,'#8d6e63',3)+rc(30,85,155,30,'#a1887f',3)+ln(40,115,40,132,K,4)+ln(175,115,175,132,K,4);
+  s+=n>=2?rc(30,72,155,14,'#bbdefb'):pa('M30 86 Q 60 70 90 84 Q 120 70 150 84 Q 170 74 185 86 Z','#bbdefb');
+  if(n===1)s+=pa('M60 80 Q 80 55 110 75 Q 130 60 150 80 L 140 90 Q 110 95 70 90 Z','#ce93d8')+el(165,138,18,7,'#fff',-10)+tx(100,22,'😵 berantakan',13,RD);
+  if(n===2)s+=ar('M120 60 L 175 60')+ar('M90 60 L 35 60')+tx(105,52,'tarik sprei hingga rata',11,BL)+el(165,138,18,7,'#fff',-10);
+  if(n===3)s+=rc(130,62,52,12,'#ce93d8',3)+rc(130,52,52,10,'#ba68c8',3)+tx(100,30,'lipat selimut',11,BL)+el(165,138,18,7,'#fff',-10);
+  if(n>=4)s+=rc(130,62,52,12,'#ce93d8',3)+rc(130,52,52,10,'#ba68c8',3)+rc(34,58,46,16,'#fff',8)+tx(100,22,n===4?'bantal di kepala ✨':'',12,'#2e7d32');
+  return sv(s,'0 0 200 150')}
+
+/* --- Day 18: piggy bottle --- */
+const PIGGY=sv(el(100,80,60,35,PK)+rc(152,70,18,20,'#f48fb1',4)+ci(163,77,2,K)+ci(163,84,2,K)+pg('70,52 78,32 90,50',PKD)+pg('110,48 120,30 128,52',PKD)+
+ [62,82,118,138].map(x=>rc(x-6,110,14,18,PKD,3)).join('')+ci(140,70,3.5,K)+ln(90,46,112,46,K,4)+pa('M40 80 Q 25 70 35 62','none',K,2)+
+ tx(100,16,'lubang koin (dibuat orang dewasa)',9,RD)+ar('M100 20 L 100 40')+tx(185,125,'tutup botol',9,'#777')+tx(100,145,'botol bekas + kertas pink',10,'#777'),'0 0 215 150');
+
+/* --- Day 21: card --- */
+const CARD1=sv(rc(30,30,140,90,'#fff')+dl(100,30,100,120)+ar('M160 40 Q 100 5 40 40')+tx(100,140,'lipat kertas menjadi 2',11,BL));
+const CARD2=sv(rc(55,20,90,115,'#ffe0ec',4)+pa(HEART,'#ef5350','#b71c1c')+tx(100,40,'Thank You',13,'#c2185b')+tx(100,125,'For My Family',10,'#c2185b'));
+
+/* --- Day 5: bottle --- */
+const bottle=(n)=>{let s='';
+  if(n<3){s+=rc(86,10,28,10,'#42a5f5',3)+rc(89,20,22,18,'#e3f2fd')+pa('M89 38 Q 70 45 72 60 L 72 130 Q 72 138 80 138 L 120 138 Q 128 138 128 130 L 128 60 Q 130 45 111 38 Z','#e3f2fd');
+    if(n===2)s+=cut(64,90,136,90)+tx(185,94,'✂ potong',11,RD)+tx(185,106,'(orang dewasa)',9,RD);
+    if(n===1)s+=tx(180,60,'cuci &',11,BL)+tx(180,72,'keringkan',11,BL)}
+  else{s+=pa('M72 90 L 72 130 Q 72 138 80 138 L 120 138 Q 128 138 128 130 L 128 90 Z',n>=4?'#fff176':'#e3f2fd');
+    s+=rc(70,84,60,8,'#90a4ae',2);
+    if(n===3)s+=tx(185,88,'tutup tepi',11,BL)+tx(185,100,'dengan selotip',11,BL)+ar('M148 88 L 134 88');
+    if(n>=4)s+=ln(85,84,80,40,'#e53935',5)+ln(100,84,100,35,'#43a047',5)+ln(115,84,122,42,'#1e88e5',5)+ci(88,108,8,'#fff')+ci(112,108,8,'#fff')+ci(90,109,3,K)+ci(110,109,3,K)+pa('M92 124 Q 100 130 108 124')+tx(185,110,'monster',11,'#d81b60')+tx(185,122,'tempat pensil!',11,'#d81b60')}
+  return sv(s,'0 0 240 150')};
+
+/* --- Day 4: sandwich --- */
+const SANDWICH=sv(rc(40,22,120,22,'#f4c27a',11)+pa('M42 58 Q 60 50 80 58 Q 100 50 120 58 Q 140 50 158 58 L 158 64 L 42 64 Z','#81c784','#2e7d32')+
+ pg('42,72 158,72 158,80 42,80',YL)+el(70,92,16,6,'#ef5350')+el(105,92,16,6,'#ef5350')+el(138,92,14,6,'#ef5350')+
+ rc(40,104,120,22,'#f4c27a',8)+[['bread',33],['lettuce',62],['cheese',79],['tomato',95],['bread',118]].map(([w,y])=>tx(166,y,w,10,'#1565c0','start')).join('')+
+ tx(20,33,'6',11,RD)+tx(20,62,'4',11,RD)+tx(20,79,'3',11,RD)+tx(20,95,'2',11,RD)+tx(20,118,'1',11,RD),'0 0 210 140');
+const SAND2=sv(rc(55,25,90,90,'#f4c27a',8)+cut(55,25,145,115)+tx(100,135,'potong diagonal → 2 segitiga 🥪',11,RD));
+
+/* --- Day 7: ticket --- */
+const TICKET=sv(rc(10,35,180,80,'#fff3c4',10)+dl(150,35,150,115)+tx(80,58,'🎤 TALENT SHOW',13,'#d81b60')+tx(80,78,'Penampil: ________',10)+tx(80,94,'Jam: ______  Tempat: ______',9)+tx(170,80,'No.1',11,'#d81b60'));
+
+/* --- HTML helpers --- */
+const ttable=(head,rows)=>`<table class="ttbl"><tr>${head.map(h=>`<th>${h}</th>`).join('')}</tr>${rows.map(r=>`<tr>${r.map(c=>`<td>${c}</td>`).join('')}</tr>`).join('')}</table>`;
+const doa=(n,ar,lat,arti)=>`<div class="doa"><b>${n}</b><div class="arab" dir="rtl" lang="ar">${ar}</div><i>${lat}</i><div>“${arti}”</div></div>`;
+
+const TUT={
+1:{time:'30–45 menit',adult:false,need:['Kertas gambar','Pensil & penghapus','Pensil warna / krayon','Penggaris (boleh)'],
+ steps:[
+  {h:'Gambar badan rumah',p:'Mulai dengan bentuk besar dulu. Gambar sebuah persegi di tengah bawah kertas. Tekan pensil pelan-pelan supaya mudah dihapus.',img:house(1)},
+  {h:'Tambahkan atap',p:'Gambar segitiga di atas persegi. Ujung segitiga sedikit lebih lebar dari badan rumah.',img:house(2)},
+  {h:'Gambar pintu',p:'Gambar persegi panjang di tengah bawah sebagai pintu. Tambahkan titik kecil untuk gagang pintu.',img:house(3)},
+  {h:'Gambar jendela & ruang impian',p:'Tambahkan jendela. Boleh juga tambah bagian impianmu: kolam renang, perosotan, perpustakaan, atau rumah pohon!',img:house(4),tip:'Rumah impian boleh unik: rumah di bawah laut, di atas awan, atau berbentuk kue!'},
+  {h:'Warnai & hias',p:'Warnai rumahmu. Tambahkan matahari, pohon, taman bunga, atau hewan peliharaan.',img:house(5)},
+  {h:'Ceritakan rumahmu',p:'Tulis 3–5 kalimat di bawah gambar, lalu ceritakan ke keluarga.',img:box(`<b>My Dream House</b><br>My dream house is <u>big and colorful</u>.<br>It has <u>three</u> bedrooms.<br>My favorite room is the <u>library</u> because <u>I love reading</u>.<br>I live there with <u>my family</u>.`,'#fffde7')},
+ ]},
+2:{time:'20–30 menit',adult:false,need:['Kertas origami persegi (15×15 cm) atau kertas HVS','Gunting (jika memakai HVS)','Spidol hitam'],
+ steps:[
+  {h:'Buat kertas persegi (jika pakai HVS)',p:'Lipat sudut kanan atas ke tepi kiri hingga tepi atas lurus dengan tepi kiri. Gunting sisa kertas di bawahnya. Buka lipatan: jadilah persegi! Lewati langkah ini kalau sudah punya kertas origami.',img:DOG[0]},
+  {h:'Letakkan seperti wajik',p:'Letakkan kertas seperti wajik (sudut di atas). Sisi putih menghadap ke atas. Lipat sudut atas ke sudut bawah sehingga menjadi segitiga.',img:DOG[1]},
+  {h:'Buat garis tengah',p:'Lipat segitiga menjadi dua (sudut kiri bertemu sudut kanan), tekan lipatannya, lalu buka lagi. Garis tengah membantu agar telinga sama besar.',img:DOG[2]},
+  {h:'Lipat telinga',p:'Lipat sudut kiri ke bawah secara miring, lalu sudut kanan ke bawah juga. Usahakan kedua telinga sama besar.',img:DOG[3],tip:'Telinga boleh lebih panjang atau lebih pendek — setiap anjing punya gaya sendiri!'},
+  {h:'Lipat moncong',p:'Lipat ujung bawah ke atas sedikit (hanya 1 lapis kertas) untuk membuat moncong.',img:DOG[4]},
+  {h:'Gambar wajah',p:'Gambar 2 mata, hidung, dan mulut dengan spidol. Anjing origamimu selesai! Beri nama, lalu buat teman-temannya dengan warna kertas lain.',img:DOG[5],tip:'Tantangan: tempel di kertas dan gambar badan anjingnya, atau buat jadi pembatas buku.'},
+ ]},
+3:{time:'15 menit + 5 menit tiap hari',adult:true,need:['Gelas plastik bekas','Tanah','Biji kacang hijau / cabai / tomat','Air & sendok','Gunting/paku kecil (orang dewasa)'],
+ steps:[
+  {h:'Siapkan gelas berlubang',p:'Minta orang dewasa membuat 3–4 lubang kecil di dasar gelas. Lubang ini agar air tidak menggenang dan akar tidak busuk.',img:cup(1)},
+  {h:'Isi tanah',p:'Masukkan tanah sampai kira-kira ¾ gelas. Tekan pelan-pelan agar padat.',img:cup(2)},
+  {h:'Tanam biji',p:'Buat lubang sedalam satu ruas jari, masukkan 2–3 biji, lalu tutup lagi dengan tanah tipis.',img:cup(3),tip:'Kacang hijau paling cepat tumbuh (1–3 hari). Bisa juga ditanam di kapas basah!'},
+  {h:'Siram & jemur',p:'Siram sedikit sampai tanah lembap (jangan sampai banjir). Letakkan di tempat yang terkena sinar matahari pagi.',img:cup(4)},
+  {h:'Rawat setiap hari',p:'Siram setiap pagi. Perhatikan tunas yang mulai muncul!',img:cup(5)},
+  {h:'Catat pengamatan',p:'Ukur tinggi tanaman dengan penggaris dan catat di tabel seperti ini.',img:ttable(['Hari ke-','Tinggi (cm)','Jumlah daun','Catatan'],[['1','0','0','biji ditanam'],['3','…','…','…'],['5','…','…','…'],['7','…','…','…']])},
+ ]},
+4:{time:'20–30 menit',adult:true,safety:'Pisau hanya dipakai bersama orang dewasa. Gunakan pisau roti/plastik.',need:['2 lembar roti tawar','Selada, keju, tomat (atau telur/selai)','Piring & pisau roti','Untuk salad buah: 3 macam buah, yoghurt/susu kental manis, mangkuk'],
+ steps:[
+  {h:'Cuci tangan',p:'Cuci tangan dengan sabun selama 20 detik. Cuci juga sayur dan buah dengan air mengalir.',img:'🧼🙌💧'},
+  {h:'Siapkan bahan',p:'Letakkan semua bahan di meja. Sebutkan nama bahan dalam bahasa Inggris: bread, lettuce, cheese, tomato.',img:'🍞🥬🧀🍅'},
+  {h:'Susun sandwich',p:'Susun dari bawah: ① roti, ② tomat, ③ keju, ④ selada, lalu tutup dengan ⑤ roti. Tekan pelan.',img:SANDWICH},
+  {h:'Potong & sajikan',p:'Minta bantuan orang dewasa memotong sandwich secara diagonal. Sajikan di piring.',img:SAND2},
+  {h:'Atau buat salad buah',p:'Potong buah kecil-kecil (dibantu orang dewasa), masukkan ke mangkuk, tambahkan yoghurt atau sedikit susu, aduk pelan.',img:'🍉🍌🍎➡️🥣'},
+  {h:'Makan bersama & bersih-bersih',p:'Ajak keluarga mencicipi. Setelah itu, cuci piring dan rapikan meja. Chef hebat selalu membersihkan dapurnya!',img:'👨‍🍳😋🧽'},
+ ]},
+5:{time:'30–45 menit',adult:true,safety:'Memotong botol hanya dilakukan oleh orang dewasa. Tepi potongan bisa tajam.',need:['Botol plastik bekas','Gunting/cutter (orang dewasa)','Selotip/lakban warna','Kertas warna, lem, spidol'],
+ steps:[
+  {h:'Cuci botol',p:'Cuci botol bekas dan keringkan. Lepas labelnya.',img:bottle(1)},
+  {h:'Potong botol',p:'Buat garis dengan spidol di tengah botol. Minta orang dewasa memotong mengikuti garis. Pakai bagian bawah botol.',img:bottle(2)},
+  {h:'Amankan tepinya',p:'Tutup tepi potongan dengan selotip atau lakban agar tidak melukai tangan.',img:bottle(3)},
+  {h:'Hias jadi monster lucu',p:'Tempel kertas warna, gambar mata dan mulut. Isi dengan pensil — jadilah tempat pensil monster!',img:bottle(4),tip:'Ide lain: tutup botol jadi mozaik, kardus jadi rumah boneka, gulungan tisu jadi teropong.'},
+ ]},
+6:{time:'45–60 menit',adult:false,need:['1 lembar kertas HVS/A4','Gunting','Pensil warna & pensil'],
+ steps:[
+  {h:'Lipat memanjang',p:'Letakkan kertas mendatar. Lipat bagian atas ke bawah (memanjang), tekan, lalu buka lagi.',img:BOOK[0]},
+  {h:'Buat 8 kotak',p:'Lipat kertas menjadi 2, lalu 2 lagi, lalu 2 lagi ke arah yang sama. Buka: kertas terbagi menjadi 8 kotak.',img:BOOK[1]},
+  {h:'Gunting di tengah',p:'Lipat kertas menjadi dua (kiri ke kanan). Gunting dari lipatan sepanjang garis tengah hanya sampai garis kotak berikutnya. Buka lagi: ada celah di tengah.',img:BOOK[2]},
+  {h:'Bentuk buku',p:'Lipat memanjang lagi. Pegang kedua ujung dan dorong ke tengah sampai celah terbuka membentuk tanda +. Lipat ratakan menjadi buku.',img:BOOK[3]},
+  {h:'Isi ceritamu',p:'Sampul: judul + namamu. Halaman 1–6: awal, masalah, petualangan, penyelesaian, akhir bahagia. Halaman belakang: “The End”.',img:BOOK[4],tip:'Bingung cerita apa? Coba: “Petualangan Lumba-lumba Kecil” atau “Hari Liburku yang Seru”.'},
+ ]},
+7:{time:'30–60 menit',adult:false,need:['Bakat yang ingin ditampilkan','Kertas untuk tiket & poster','Kursi untuk penonton','HP untuk merekam (dipegang orang tua)'],
+ steps:[
+  {h:'Pilih bakatmu',p:'Pilih satu: bernyanyi, menari, membaca puisi, hafalan surah, sulap sederhana, bermain musik, atau senam.',img:'🎤💃📜🎹🤸'},
+  {h:'Latihan 3 kali',p:'Latih penampilanmu minimal 3 kali. Berdiri tegak, suara jelas, dan tersenyum.',img:'🔁🔁🔁'},
+  {h:'Buat tiket & panggung',p:'Buat tiket untuk keluarga. Siapkan “panggung” di ruang tamu dan kursi penonton.',img:TICKET},
+  {h:'Tampil!',p:'Ucapkan salam dan perkenalkan diri: “Hello everyone, my name is … I will sing …”. Tampil dengan percaya diri!',img:'🌟🎭🌟'},
+  {h:'Tutup dengan terima kasih',p:'Bungkukkan badan dan ucapkan terima kasih. Minta penonton memberi komentar positif.',img:'🙇👏👏'},
+ ]},
+8:{time:'30–60 menit',adult:false,need:['Congklak + 98 biji (atau kerikil/biji saga)','Kapur / selotip untuk engklek','Gacuk (pecahan genteng/batu pipih)','Tali untuk lompat tali'],
+ steps:[
+  {h:'Congklak: siapkan papan',p:'Setiap pemain punya 7 lubang kecil di sisinya dan 1 lumbung besar. Isi setiap lubang kecil dengan 7 biji. Lumbung masih kosong.',img:CONGKLAK},
+  {h:'Congklak: cara bermain',p:'Ambil semua biji dari satu lubangmu, bagikan satu per satu ke lubang berikutnya searah jarum jam, termasuk lumbungmu (lewati lumbung lawan). Jika biji terakhir jatuh di lubang berisi, ambil dan lanjutkan. Jika jatuh di lumbungmu, jalan lagi. Jika jatuh di lubang kosong, giliran berhenti.',img:'🫘➡️🫘➡️🏺',tip:'Pemain dengan biji terbanyak di lumbung adalah pemenangnya. Sambil bermain, latihan berhitung!'},
+  {h:'Engklek: gambar petak',p:'Gambar petak di halaman dengan kapur (atau selotip di lantai) seperti gambar ini.',img:ENGKLEK},
+  {h:'Engklek: cara bermain',p:'Lempar gacuk ke petak 1. Lompat dengan satu kaki di petak tunggal dan dua kaki di petak berdampingan, lewati petak yang ada gacuknya. Di gunung, berbalik arah. Saat kembali, ambil gacuk tanpa menginjak garis. Lanjut lempar ke petak 2, dan seterusnya.',img:'🦶➡️🦶🦶➡️🦶'},
+  {h:'Lompat tali',p:'Dua orang memutar tali, satu orang melompat. Hitung bersama dalam bahasa Inggris: one, two, three…',img:'🪢🤸 1, 2, 3…'},
+ ]},
+9:{time:'30–45 menit',adult:true,need:['5 benda kecil sebagai “harta”','Kertas kecil untuk petunjuk','Pensil'],
+ steps:[
+  {h:'Orang tua menyembunyikan harta',p:'Orang tua menyembunyikan 5 benda di rumah. Di tiap tempat, letakkan kertas petunjuk menuju tempat berikutnya.',img:'🧸🔑🪙🧩🎁'},
+  {h:'Baca petunjuk',p:'Mulai dari petunjuk pertama. Baca dengan teliti, lalu cari tempat yang dimaksud.',img:box(`<b>Contoh kartu petunjuk:</b><br>1. “Aku tempat kamu tidur setiap malam.” (kasur)<br>2. “Aku dingin dan menyimpan makanan.” (kulkas)<br>3. “Kamu memakaiku sebelum keluar rumah.” (rak sepatu)<br>4. “Aku punya banyak halaman.” (rak buku)`,'#fff8e1')},
+  {h:'Ikuti peta',p:'Kamu juga bisa membuat peta rumah. Tandai tempat dengan angka, dan beri ✖ di tempat harta terakhir.',img:MAP},
+  {h:'Gantian!',p:'Sekarang giliranmu menyembunyikan benda dan membuat petunjuk untuk keluarga.',img:'🔄🕵️'},
+ ]},
+10:{time:'30–45 menit',adult:false,safety:'Jangan menyentuh ulat, lebah, atau tanaman yang tidak dikenal. Cuci tangan setelahnya.',need:['Kaca pembesar (jika ada)','Buku catatan & pensil','Krayon','Kertas HVS tipis'],
+ steps:[
+  {h:'Jelajahi sekitar rumah',p:'Cari 3 daun yang berbeda, 1 bunga, dan 1 serangga kecil (cukup diamati, jangan ditangkap).',img:'🍃🌺🐞🔍'},
+  {h:'Kenali bagian daun',p:'Amati daunmu: bentuk, warna, tepi daun (halus atau bergerigi), dan tulang daunnya.',img:LEAF},
+  {h:'Cetak daun dengan krayon',p:'Letakkan daun di bawah kertas tipis (tulang daun menghadap atas). Gosok krayon miring di atasnya. Pola daun akan muncul!',img:RUB},
+  {h:'Isi jurnal penjelajah',p:'Catat temuanmu dalam tabel.',img:ttable(['Temuan','Warna','Bentuk','Ditemukan di'],[['Daun 1','…','…','…'],['Daun 2','…','…','…'],['Bunga','…','…','…'],['Serangga','…','…','…']])},
+ ]},
+11:{time:'30–60 menit',adult:true,need:['Sepeda / raket / sepatu olahraga','Air minum','Topi'],
+ steps:[
+  {h:'Pemanasan 5 menit',p:'Putar kepala pelan, putar bahu, putar pinggang, lalu lari di tempat 1 menit. Pemanasan membuat otot siap dan tidak cedera.',img:'🙆‍♂️🔄💪🏃'},
+  {h:'Pilih olahraga keluarga',p:'Bersepeda keliling kompleks, bulu tangkis, atau jalan pagi bersama keluarga minimal 20 menit.',img:'🚲🏸🚶‍♀️'},
+  {h:'Aman saat berolahraga',p:'Gunakan helm saat bersepeda, bersepeda di jalur aman bersama orang dewasa, dan istirahat jika lelah.',img:'⛑️✅'},
+  {h:'Pendinginan & minum',p:'Jalan santai 2 menit, tarik napas dalam, lalu minum air putih.',img:'🧘💧'},
+ ]},
+12:{time:'30–45 menit',adult:false,safety:'Pindahkan barang pecah belah. Gunakan bantal dan benda empuk saja.',need:['Bantal/guling','Meja atau kursi','Tali/selendang','Ember & bola kecil','Jam/stopwatch'],
+ steps:[
+  {h:'Rancang lintasan',p:'Gambar rencana lintasanmu di kertas: mulai, rintangan, dan finish.',img:OBST},
+  {h:'Pasang rintangan',p:'Susun bantal zig-zag, meja untuk merangkak di bawahnya, tali untuk dilompati, dan ember untuk melempar bola.',img:'🛋️🪑🪢🪣'},
+  {h:'Coba pelan-pelan',p:'Lewati lintasan pertama kali dengan pelan agar tahu bagian yang sulit.',img:'🐢'},
+  {h:'Ukur waktu & ulangi',p:'Minta keluarga menghitung waktumu. Ulangi dan coba lebih cepat. Catat rekor terbaikmu!',img:ttable(['Percobaan','Waktu (detik)'],[['1','…'],['2','…'],['3','…']])},
+ ]},
+13:{time:'20–30 menit',adult:true,safety:'Lakukan bersama orang dewasa. Cuka jangan kena mata; jangan diminum. Lakukan di luar atau di atas nampan.',need:['Botol kecil / gelas','Nampan','2 sendok makan baking soda','½ gelas cuka','1 tetes sabun cuci piring','Pewarna makanan merah','Tanah liat/kertas untuk gunung (opsional)'],
+ steps:[
+  {h:'Buat gunung',p:'Letakkan botol di tengah nampan. Bentuk gunung di sekelilingnya dengan tanah liat atau kertas koran (mulut botol tetap terbuka).',img:VOL1},
+  {h:'Isi botol',p:'Masukkan baking soda, 1 tetes sabun, dan beberapa tetes pewarna merah ke dalam botol.',img:'🥄🧂🫧🔴'},
+  {h:'Tuang cuka',p:'Tuang cuka perlahan ke dalam botol, lalu mundur sedikit dan amati!',img:VOL2},
+  {h:'Kenapa bisa berbuih?',p:'Baking soda (basa) bertemu cuka (asam) dan menghasilkan gas karbon dioksida. Gas itu membuat gelembung, dan sabun membuat busanya lebih banyak.',img:box('Baking soda + Cuka ➜ <b>gas CO₂</b> 🫧<br>Gelembung gas + sabun ➜ <b>busa “lava”</b> 🌋','#fbe9e7')},
+  {h:'Catat hasil percobaan',p:'Tulis: Apa yang kamu masukkan? Apa yang terjadi? Coba lagi dengan baking soda lebih banyak, apakah busanya lebih tinggi?',img:'📝🧪'},
+ ]},
+14:{time:'45–60 menit',adult:false,need:['Papan permainan / puzzle','Kertas & pensil untuk membuat papan sendiri','Dadu (atau buat dari kertas)'],
+ steps:[
+  {h:'Pilih permainan',p:'Pilih bersama: ular tangga, ludo, puzzle, monopoli, atau tebak kata/gaya.',img:'🎲🧩🃏'},
+  {h:'Buat ular tangga sendiri',p:'Gambar kotak 5×5 dan beri nomor 1–25 berkelok. Tambahkan tangga (naik) dan ular (turun).',img:miniBoard()},
+  {h:'Main tebak gaya',p:'Satu orang memperagakan kata (hewan, pekerjaan, benda) tanpa bicara, yang lain menebak. Bisa dalam bahasa Inggris!',img:'🐘🧑‍🚒🚗❓'},
+  {h:'Main dengan sportif',p:'Bergantian dengan tertib, tidak curang, dan beri selamat kepada pemenang.',img:'🤝🏆'},
+ ]},
+15:{time:'20–30 menit',adult:false,need:['Keranjang baju kotor','Kotak mainan','Kain lap'],
+ steps:[
+  {h:'Lihat kamarmu',p:'Foto atau lihat kondisi kamar sebelum dirapikan.',img:bed(1)},
+  {h:'Rapikan sprei',p:'Tarik setiap sudut sprei hingga rata dan masukkan ujungnya ke bawah kasur.',img:bed(2)},
+  {h:'Lipat selimut',p:'Lipat selimut menjadi dua, lalu dua lagi. Letakkan di ujung kaki tempat tidur.',img:bed(3)},
+  {h:'Letakkan bantal',p:'Tepuk-tepuk bantal agar mengembang, lalu letakkan di kepala tempat tidur.',img:bed(4)},
+  {h:'Rapikan barang lain',p:'Mainan ke kotak, buku ke rak, baju kotor ke keranjang, sampah ke tempat sampah. Foto “sesudah”!',img:ttable(['Tugas','✔'],[['Tempat tidur rapi','☐'],['Mainan di kotak','☐'],['Buku di rak','☐'],['Baju kotor di keranjang','☐'],['Lantai bersih','☐']])},
+ ]},
+16:{time:'20–30 menit',adult:true,need:['Sapu / lap / gayung','Semangat membantu!'],
+ steps:[
+  {h:'Tawarkan bantuan',p:'Datangi Ayah atau Ibu dan ucapkan: “Can I help you?” atau “Boleh aku bantu?”',img:'🙋‍♀️💬'},
+  {h:'Pilih tugas yang cocok',p:'Pilih tugas sesuai kemampuanmu.',img:ttable(['Tugas','Ikon'],[['Menyapu lantai','🧹'],['Menyiram tanaman','🪴'],['Melipat baju','👕'],['Menata meja makan','🍽️'],['Membuang sampah','🗑️']])},
+  {h:'Kerjakan sampai selesai',p:'Kerjakan dengan teliti. Jika bingung, tanyakan caranya.',img:'💪✅'},
+  {h:'Rapikan alat',p:'Kembalikan alat ke tempatnya, lalu laporkan: “I’m done!”',img:'🧹➡️📦'},
+ ]},
+17:{time:'Sepanjang hari',adult:false,need:['Hati yang baik ❤️'],
+ steps:[
+  {h:'Pilih kebaikan',p:'Pilih satu atau lebih dari kartu bingo kebaikan ini. Lakukan tanpa disuruh!',img:`<div class="bingo">${['Berbagi makanan','Membantu adik','Mengucap terima kasih','Memuji teman','Merapikan sandal','Menghibur yang sedih','Menyapa tetangga','Memberi minum hewan','Membantu orang tua'].map(t=>`<div>${t}</div>`).join('')}</div>`},
+  {h:'Lakukan dengan tulus',p:'Kebaikan tidak perlu diumumkan. Lakukan dengan senyum.',img:'😊🤲'},
+  {h:'Renungkan',p:'Tulis: Kebaikan apa yang kulakukan? Bagaimana perasaan orang itu? Bagaimana perasaanku?',img:'📝💖'},
+ ]},
+18:{time:'30 menit',adult:true,safety:'Lubang koin dibuat oleh orang dewasa.',need:['Botol plastik bekas / kaleng','Kertas warna & lem','Tutup botol untuk kaki','Uang jajan yang disisihkan'],
+ steps:[
+  {h:'Buat celengan babi',p:'Tempel kertas pink di botol. Gunakan tutup botol sebagai hidung dan kaki, buat telinga dari kertas. Minta orang dewasa membuat lubang koin.',img:PIGGY},
+  {h:'Sisihkan uang jajan',p:'Setiap hari sisihkan sebagian uang jajanmu, misalnya Rp1.000–Rp2.000.',img:'🪙➡️🐷'},
+  {h:'Hitung tabunganmu',p:'Catat setiap kali menabung.',img:ttable(['Tanggal','Masuk (Rp)','Jumlah (Rp)'],[['…','1.000','1.000'],['…','2.000','3.000'],['…','…','…']])},
+  {h:'Tulis tujuanmu',p:'Aku menabung untuk: ______. Targetku: Rp ______.',img:'🎯📒'},
+ ]},
+19:{time:'15–30 menit',adult:true,need:['Al-Qur’an / buku doa','Orang tua sebagai penyimak'],
+ steps:[
+  {h:'Pilih doa atau surah',p:'Pilih satu doa harian di bawah ini, atau surah pendek (Al-Ikhlas, Al-Kautsar, An-Nas, Al-Falaq).',img:doa('Doa sebelum makan','اَللّٰهُمَّ بَارِكْ لَنَا فِيْمَا رَزَقْتَنَا وَقِنَا عَذَابَ النَّارِ','Allāhumma bārik lanā fīmā razaqtanā wa qinā ‘adzāban-nār','Ya Allah, berkahilah rezeki yang Engkau berikan kepada kami dan peliharalah kami dari siksa neraka.')},
+  {h:'Doa lainnya',p:'Contoh doa harian lain yang bisa dihafal:',img:doa('Doa sesudah makan','اَلْحَمْدُ لِلّٰهِ الَّذِيْ أَطْعَمَنَا وَسَقَانَا وَجَعَلَنَا مُسْلِمِيْنَ','Alhamdulillāhilladzī ath‘amanā wa saqānā wa ja‘alanā muslimīn','Segala puji bagi Allah yang telah memberi kami makan dan minum serta menjadikan kami orang Islam.')+doa('Doa sebelum tidur','بِاسْمِكَ اللّٰهُمَّ أَحْيَا وَبِاسْمِكَ أَمُوْتُ','Bismikallāhumma aḥyā wa bismika amūt','Dengan nama-Mu ya Allah, aku hidup dan aku mati.')+doa('Doa untuk kedua orang tua','رَبِّ اغْفِرْ لِيْ وَلِوَالِدَيَّ وَارْحَمْهُمَا كَمَا رَبَّيَانِيْ صَغِيْرًا','Rabbighfir lī wa liwālidayya warḥamhumā kamā rabbayānī ṣaghīrā','Ya Tuhanku, ampunilah aku dan kedua orang tuaku, dan sayangilah mereka sebagaimana mereka menyayangiku sewaktu kecil.')},
+  {h:'Hafalkan sedikit demi sedikit',p:'Dengarkan/baca 3 kali. Hafalkan potongan pertama, ulang 5 kali. Tambah potongan berikutnya. Gabungkan semua.',img:'👂3× ➡️ 🔁5× ➡️ 🧩'},
+  {h:'Setor hafalan',p:'Baca hafalanmu di depan orang tua tanpa melihat. Minta paraf di logbook!',img:'🤲✍️'},
+ ]},
+20:{time:'20–30 menit',adult:false,need:['Kertas surat / kertas bergaris','Pensil warna','Amplop (atau lipat kertas)'],
+ steps:[
+  {h:'Siapkan kertas surat',p:'Hias tepi kertas dengan gambar kecil. Tulis tanggal di pojok kanan atas.',img:'✉️🖍️📅'},
+  {h:'Tulis suratmu',p:'Gunakan kerangka ini dan lengkapi titik-titiknya.',img:box(`Malang, ____________<br><br><b>Dear Future Me,</b><br>Sekarang aku kelas 3 dan berumur ___ tahun.<br>Hal yang paling aku sukai: _________.<br>Cita-citaku: _________ karena _________.<br>Tahun depan aku ingin bisa _________.<br>Pesanku untukmu: tetap semangat dan _________!<br><br>Love,<br>__________`,'#fffde7')},
+  {h:'Masukkan ke amplop',p:'Lipat surat dan masukkan ke amplop. Tulis: “Buka pada liburan tahun depan”.',img:'📨🔒'},
+  {h:'Simpan baik-baik',p:'Titipkan pada orang tua atau simpan di kotak rahasia.',img:'🗃️⏳'},
+ ]},
+21:{time:'30 menit',adult:false,need:['Kertas warna','Pensil warna & spidol','Lem & hiasan (opsional)'],
+ steps:[
+  {h:'Lipat kertas',p:'Lipat kertas menjadi dua seperti buku.',img:CARD1},
+  {h:'Hias bagian depan',p:'Gambar hati besar dan tulis “Thank You”.',img:CARD2},
+  {h:'Tulis pesan di dalam',p:'Tulis ucapan terima kasih untuk keluargamu.',img:box(`<b>Dear Family,</b><br>Thank you for ______.<br>My best holiday moment is ______.<br>I love you! ❤️<br>— ______`,'#ffe0ec')},
+  {h:'Berikan & ceritakan',p:'Berikan kartu sambil memeluk keluarga. Ceritakan pengalaman liburan paling seru dari 21 hari ini!',img:'🎁🤗💬'},
+ ]},
+};
+
+/* ================= VIEWER ================= */
+let tutId=null,tutStep=0,tutAll=false;
+function openTut(id){tutId=id;tutStep=0;tutAll=false;closeModal();renderTut();document.getElementById('tutBg').classList.add('show')}
+function closeTut(){document.getElementById('tutBg').classList.remove('show')}
+function imgHTML(img){if(!img)return'';return img.trim().startsWith('<')?img:`<div class="temoji">${img}</div>`}
+function stepHTML(s,i,n){return `<div class="tstep">
+  <div class="timg">${imgHTML(s.img)}</div>
+  <div class="tnum">Langkah ${i+1} dari ${n}</div><h3>${s.h}</h3><p>${s.p}</p>${s.tip?`<div class="ttip">💡 ${s.tip}</div>`:''}</div>`}
+function renderTut(){const a=ACTS.find(x=>x.id===tutId),t=TUT[tutId],n=t.steps.length;
+  document.getElementById('tutHead').style.background=WEEKS[a.w].bg;
+  document.getElementById('tutHead').innerHTML=`<div class="emo">${a.e}</div><div style="flex:1"><small style="color:${WEEKS[a.w].c};font-weight:800">DAY ${a.id} · TUTORIAL</small><h2>${a.t}</h2>
+   <div class="tmeta"><span>⏰ ${t.time}</span>${t.adult?'<span>👨‍👩‍👧 Dengan orang dewasa</span>':'<span>🙋 Bisa sendiri</span>'}</div></div>`;
+  let h=`<details class="tneed" ${tutStep===0||tutAll?'open':''}><summary>🧰 Siapkan dulu (${t.need.length})</summary><div class="needs">${t.need.map(x=>`<label><input type="checkbox"> ${x}</label>`).join('')}</div></details>`;
+  if(t.safety)h+=`<div class="tsafe">⚠️ ${t.safety}</div>`;
+  if(tutAll)h+=t.steps.map((s,i)=>stepHTML(s,i,n)).join('');
+  else h+=stepHTML(t.steps[tutStep],tutStep,n)+`<div class="tdots">${t.steps.map((_,i)=>`<button class="${i===tutStep?'on':''}" onclick="tutStep=${i};renderTut()" aria-label="Langkah ${i+1}"></button>`).join('')}</div>`;
+  document.getElementById('tutBody').innerHTML=h;
+  const last=tutStep===n-1;
+  document.getElementById('tutFoot').innerHTML=tutAll
+   ?`<button class="btn btn-ghost" onclick="tutAll=false;renderTut()">👆 Satu per satu</button><button class="btn btn-ghost" onclick="printTut()">🖨️ Cetak</button><button class="btn btn-green" onclick="closeTut();openAct(${tutId})">✅ Catat aktivitasku</button>`
+   :`<div class="tnav"><button class="btn btn-ghost" ${tutStep===0?'disabled style="opacity:.4"':''} onclick="tutStep--;renderTut()">◀ Kembali</button>
+     ${last?`<button class="btn btn-green big" onclick="closeTut();openAct(${tutId})">✅ Selesai! Catat aktivitasku</button>`:`<button class="btn btn-primary big" onclick="tutStep++;renderTut()">Lanjut ▶</button>`}</div>
+     <div class="sub-acts"><button class="btn btn-ghost" onclick="closeTut()">Tutup</button><button class="btn btn-ghost" onclick="tutAll=true;renderTut()">📄 Lihat semua langkah</button><button class="btn btn-ghost" onclick="printTut()">🖨️ Cetak tutorial</button></div>`;
+  document.querySelector('#tutBg .modal').scrollTop=0}
+function printTut(){tutAll=true;renderTut();doPrint('print-tut',false)}
+document.getElementById('tutBg').onclick=e=>{if(e.target.id==='tutBg')closeTut()};
+document.addEventListener('keydown',e=>{if(!document.getElementById('tutBg').classList.contains('show')||tutAll)return;const n=TUT[tutId].steps.length;
+  if(e.key==='ArrowRight'&&tutStep<n-1){tutStep++;renderTut()}if(e.key==='ArrowLeft'&&tutStep>0){tutStep--;renderTut()}if(e.key==='Escape')closeTut()});
+
+/* ================= VIDEO YOUTUBE ================= */
+const VIDS={
+ 1:[['Mp_o47qA_H8','Cara menggambar & mewarnai rumah (TK–SD kelas 3)']],
+ 2:[['BDiDR6QZRPI','Origami kepala anjing yang mudah'],['u8kXkTuj5Vs','Origami kepala anjing untuk PAUD/TK/SD']],
+ 3:[['NabFtG2tGOM','Menanam kacang hijau di gelas plastik'],['vGls7iYVouM','Eksperimen sains: Kacang Ajaib']],
+ 4:[['odFRFXJBYO4','Cara membuat salad buah untuk anak-anak']],
+ 5:[['uk5CP6DnEK8','Tempat pensil dari botol bekas'],['aTV46AhQ-lw','Prakarya SD: tempat pensil dari botol plastik']],
+ 6:[['8_d1jz9F0lE','Buku mini dari kertas HVS tanpa lem'],['AdLM4e_fAA4','Mini-book from one sheet of paper (English)']],
+ 8:[['aNnPbN5IvKk','Tutorial cara main congklak/dakon'],['7d6157qCbwc','Tutorial bermain engklek'],['dWGFdGXtgAY','Bermain lompat tali']],
+ 9:[['EJGRE2QOwAQ','At-home treasure hunt with 10 clues (English)']],
+ 10:[['Fb_nf10vlO0','Nature drawings with leaf rubbings (English)'],['Gx27myPwpzY','Leaf rubbing art (English)']],
+ 11:[['IoL8VxIOvkE','PJOK kelas 3 SD: pemanasan sebelum olahraga'],['az31j2DwPSc','Gerakan pemanasan olahraga untuk anak']],
+ 12:[['N4pZ30p7cvc','Indoor obstacle course dari bantal (English)']],
+ 13:[['WTMO2IJyAo8','Percobaan sains: letusan gunung berapi (SD)'],['fReYKqloWmk','Percobaan gunung meletus']],
+ 15:[['gqVNflKbgRs','How to make your bed – by a kid (English)'],['IKjS1HbA_vc','How to make your bed (English)']],
+ 18:[['oKsa7Yh9zCY','Celengan babi dari botol plastik bekas']],
+ 19:[['eM758-hS85A','Doa sebelum & sesudah makan beserta artinya'],['G5O_TpkKibg','Kumpulan doa anak sehari-hari']],
+ 21:[['CMUNQt8gPc8','Kartu ucapan dari kertas lipat (TK & SD)'],['wiBkgnom-xM','Kartu ucapan terima kasih yang mudah']],
+};
+let vidId=null,vidIdx=0;
+function openVid(id){vidId=id;vidIdx=0;renderVid();document.getElementById('vidBg').classList.add('show')}
+function closeVid(){document.getElementById('vidBg').classList.remove('show');document.getElementById('vidFrame').innerHTML=''}
+function renderVid(){const a=ACTS.find(x=>x.id===vidId),list=VIDS[vidId],[yt,title]=list[vidIdx];
+  document.getElementById('vidTitle').innerHTML=`<small style="color:${WEEKS[a.w].c};font-weight:800">DAY ${a.id} · VIDEO INSPIRASI</small><h2>${a.e} ${a.t}</h2>`;
+  document.getElementById('vidFrame').innerHTML=`<iframe src="https://www.youtube-nocookie.com/embed/${yt}?rel=0&modestbranding=1" title="${esc(title)}" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>`;
+  document.getElementById('vidList').innerHTML=list.map(([v,t],i)=>`<button class="vitem ${i===vidIdx?'on':''}" onclick="vidIdx=${i};renderVid()">
+     <img src="https://i.ytimg.com/vi/${v}/mqdefault.jpg" alt="" loading="lazy"><span>${esc(t)}</span></button>`).join('');
+  document.getElementById('vidOpen').href=`https://www.youtube.com/watch?v=${yt}`}
+function vidBtn(id,cls=''){const n=(VIDS[id]||[]).length;return n?`<button class="btn vid-btn ${cls}" onclick="openVid(${id})">▶️ Video tutorial${n>1?` (${n})`:''}</button>`:''}
+document.getElementById('vidBg').onclick=e=>{if(e.target.id==='vidBg')closeVid()};
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&document.getElementById('vidBg').classList.contains('show'))closeVid()});
+/* hook ke tutorial & jendela aktivitas */
+const _renderTut=renderTut;
+renderTut=function(){_renderTut();const v=vidBtn(tutId);if(v)document.getElementById('tutHead').querySelector('div[style]').insertAdjacentHTML('beforeend',`<div style="margin-top:6px">${v}</div>`)};
+const _openAct=openAct;
+openAct=function(id){_openAct(id);document.getElementById('mVid').innerHTML=vidBtn(id,'full')};
+const _renderBoard=renderBoard;
+renderBoard=function(){_renderBoard();document.querySelectorAll('#boardWrap .tile').forEach(t=>{const id=+t.querySelector('.num').textContent;if(VIDS[id])t.insertAdjacentHTML('beforeend','<span class="vdot" title="Ada video">▶</span>')})};
+renderBoard();
+
 </script>
 </body>
 </html>
