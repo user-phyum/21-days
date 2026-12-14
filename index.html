@@ -310,7 +310,7 @@ footer{text-align:center;font-family:'Baloo 2';font-weight:800;color:var(--blue)
   body.print-cert #certBg{display:block!important;position:static;background:none;padding:0}
   body.print-cert #certBg .modal{box-shadow:none;max-width:none;max-height:none;overflow:visible;background:none;border-radius:0}
   body.print-cert .cert-scroll{padding:0}
-  body.print-cert .cert{width:277mm;box-shadow:none;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  body.print-cert .cert{width:272mm;margin:0 auto;box-shadow:none;-webkit-print-color-adjust:exact;print-color-adjust:exact}
 }
 .print-head{display:none;margin-bottom:12px}
 </style>
@@ -549,7 +549,7 @@ footer{text-align:center;font-family:'Baloo 2';font-weight:800;color:var(--blue)
 <div class="modal-bg" id="certBg">
   <div class="modal">
     <div class="cert-tools">
-      <span class="muted" style="margin-right:auto;font-weight:700;font-size:.85rem;align-self:center">Tips: pilih kertas A4 <b>Landscape</b> dan aktifkan “Background graphics”.</span>
+      <span class="muted" style="margin-right:auto;font-weight:700;font-size:.82rem;align-self:center;line-height:1.4">📄 Nama file: <b id="certFile"></b><br>A4 Landscape otomatis · pilih “Simpan sebagai PDF” & aktifkan “Background graphics”.</span>
       <button class="btn btn-ghost" onclick="closeCert()">Tutup</button>
       <button class="btn btn-green" onclick="printCert()">🖨️ Cetak / Simpan PDF</button>
     </div>
@@ -655,7 +655,7 @@ function renderShop(){const p=points();
 
 /* ---------- Certificate ---------- */
 function fmtDate(d){return d?new Date(d+'T00:00').toLocaleDateString('id-ID',{day:'numeric',month:'long',year:'numeric'}):'-'}
-function openCert(kind){
+function openCert(kind){certKind=kind;
   if(kind==='final'&&doneCount()<21){toast(`🏆 Selesaikan ${21-doneCount()} aktivitas lagi untuk sertifikat juara`);return}
   if(!S.name.trim()){const n=prompt('Tulis nama lengkapmu untuk sertifikat:');if(!n||!n.trim())return;S.name=n.trim();save();renderHeader()}
   const p=points();const stk=ownedStickers();
@@ -687,17 +687,24 @@ function openCert(kind){
       ${mid}${stkHTML}
       <div class="sign"><div><div class="line">Orang Tua</div></div><div class="medal">${kind==='final'?'🥇':'🏅'}</div><div><div class="line">Wali Kelas 3 Aspire</div></div></div>
     </div>`;
+  document.getElementById('certFile').textContent=certFileName()+'.pdf';
   document.getElementById('certBg').classList.add('show')}
 function closeCert(){document.getElementById('certBg').classList.remove('show')}
 let pageStyle=null;
-function doPrint(cls,landscape){
-  if(!pageStyle){pageStyle=document.createElement('style');document.head.appendChild(pageStyle)}
-  pageStyle.textContent=landscape?'@page{size:A4 landscape;margin:8mm}':'@page{size:A4 portrait;margin:12mm}';
+function doPrint(cls,landscape,title){
+  if(!pageStyle){pageStyle=document.createElement('style');pageStyle.media='print';document.head.appendChild(pageStyle)}
+  pageStyle.textContent=landscape?'@page{size:A4 landscape;size:297mm 210mm;margin:5mm}':'@page{size:A4 portrait;margin:12mm}';
+  const oldTitle=document.title;if(title)document.title=title;
   document.body.classList.add(cls);
-  const done=()=>{document.body.classList.remove(cls)};
+  let restored=false;const done=()=>{if(restored)return;restored=true;document.body.classList.remove(cls);document.title=oldTitle};
   window.addEventListener('afterprint',done,{once:true});
-  window.print();setTimeout(done,1500)}
-function printCert(){doPrint('print-cert',true)}
+  setTimeout(()=>{window.print();setTimeout(()=>{if(!window.matchMedia('print').matches)done()},3000)},60)}
+let certKind=null;
+const safeName=s=>String(s).replace(/[\\/:*?"<>|#%&{}$!'@+`=]/g,'').replace(/\s+/g,' ').trim();
+function certFileName(){const nm=safeName(S.name||'Siswa');
+  if(certKind==='final')return `Week 1-3_Day 1-21_21 Days Champion_${nm}`;
+  const a=ACTS.find(x=>x.id===certKind);return `Week ${a.w}_Day ${a.id}_${safeName(a.t)}_${nm}`}
+function printCert(){doPrint('print-cert',true,certFileName())}
 
 /* ---------- Render ---------- */
 function renderAll(){renderHeader();renderBoard();renderLog();renderChecklist();renderVocab();renderRaceBest();renderShop();
